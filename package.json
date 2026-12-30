@@ -28,10 +28,10 @@
   "devDependencies": {
     "@jira-mgr/config-lint": "workspace:*",
     "@jira-mgr/config-ts": "workspace:*",
-    "@types/node": "^26.6.5",
-    "oxlint": "^1.88.0",
-    "oxlint-tsgolint": "^7.0.2004",
-    "prettier": "^3.9.10",
-    "typescript": "~7.0.2"
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "prettier": "^3.10.3",
+    "typescript": "~7.1.2"
   }
 }
